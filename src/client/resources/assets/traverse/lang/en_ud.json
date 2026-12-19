@@ -1,0 +1,59 @@
+{
+  "biome.traverse.arid_highlands": "spuɐꞁɥᵷᴉH pᴉɹ∀",
+  "biome.traverse.autumnal_woods": "spooM ꞁɐuɯnʇn∀",
+  "biome.traverse.coniferous_forest": "ʇsǝɹoℲ snoɹǝɟᴉuoƆ",
+  "biome.traverse.desert_shrubland": "puɐꞁqnɹɥS ʇɹǝsǝᗡ",
+  "biome.traverse.lush_swamp": "dɯɐʍS ɥsnꞀ",
+  "biome.traverse.flatlands": "spuɐꞁʇɐꞁℲ",
+  "biome.traverse.mini_jungle": "ǝꞁᵷunſ ᴉuᴉW",
+  "biome.traverse.rolling_hills": "sꞁꞁᴉH ᵷuᴉꞁꞁoᴚ",
+  "biome.traverse.snowy_coniferous_forest": "ʇsǝɹoℲ snoɹǝɟᴉuoƆ ʎʍouS",
+  "biome.traverse.woodlands": "spuɐꞁpooM",
+
+  "block.traverse.red_autumnal_leaves": "sǝʌɐǝꞀ ꞁɐuɯnʇn∀ pǝᴚ",
+  "block.traverse.brown_autumnal_leaves": "sǝʌɐǝꞀ ꞁɐuɯnʇn∀ uʍoɹᗺ",
+  "block.traverse.orange_autumnal_leaves": "sǝʌɐǝꞀ ꞁɐuɯnʇn∀ ǝᵷuɐɹO",
+  "block.traverse.yellow_autumnal_leaves": "sǝʌɐǝꞀ ꞁɐuɯnʇn∀ ʍoꞁꞁǝ⅄",
+
+  "block.traverse.red_autumnal_sapling": "ᵷuᴉꞁdɐS ꞁɐuɯnʇn∀ pǝᴚ",
+  "block.traverse.brown_autumnal_sapling": "ᵷuᴉꞁdɐS ꞁɐuɯnʇn∀ uʍoɹᗺ",
+  "block.traverse.orange_autumnal_sapling": "ᵷuᴉꞁdɐS ꞁɐuɯnʇn∀ ǝᵷuɐɹO",
+  "block.traverse.yellow_autumnal_sapling": "ᵷuᴉꞁdɐS ꞁɐuɯnʇn∀ ʍoꞁꞁǝ⅄",
+
+  "block.traverse.potted_red_autumnal_sapling": "ᵷuᴉꞁdɐS ꞁɐuɯnʇn∀ pǝᴚ pǝʇʇoԀ",
+  "block.traverse.potted_brown_autumnal_sapling": "ᵷuᴉꞁdɐS ꞁɐuɯnʇn∀ uʍoɹᗺ pǝʇʇoԀ",
+  "block.traverse.potted_orange_autumnal_sapling": "ᵷuᴉꞁdɐS ꞁɐuɯnʇn∀ ǝᵷuɐɹO pǝʇʇoԀ",
+  "block.traverse.potted_yellow_autumnal_sapling": "ᵷuᴉꞁdɐS ꞁɐuɯnʇn∀ ʍoꞁꞁǝ⅄ pǝʇʇoԀ",
+
+  "block.traverse.fir_log": "ᵷoꞀ ɹᴉℲ",
+  "block.traverse.stripped_fir_log": "ᵷoꞀ ɹᴉℲ pǝddᴉɹʇS",
+  "block.traverse.stripped_fir_wood": "pooM ɹᴉℲ pǝddᴉɹʇS",
+  "block.traverse.fir_wood": "pooM ɹᴉℲ",
+  "block.traverse.fir_leaves": "sǝʌɐǝꞀ ɹᴉℲ",
+  "block.traverse.fir_sapling": "ᵷuᴉꞁdɐS ɹᴉℲ",
+  "block.traverse.potted_fir_sapling": "ᵷuᴉꞁdɐS ɹᴉℲ pǝʇʇoԀ",
+  "block.traverse.fir_planks": "sʞuɐꞁԀ ɹᴉℲ",
+  "block.traverse.fir_stairs": "sɹᴉɐʇS ɹᴉℲ",
+  "block.traverse.fir_slab": "qɐꞁS ɹᴉℲ",
+  "block.traverse.fir_sign": "uᵷᴉS ɹᴉℲ",
+  "block.traverse.fir_hanging_sign": "uᵷᴉS ᵷuᴉᵷuɐH ɹᴉℲ",
+  "block.traverse.fir_button": "uoʇʇnᗺ ɹᴉℲ",
+  "block.traverse.fir_pressure_plate": "ǝʇɐꞁԀ ǝɹnssǝɹԀ ɹᴉℲ",
+  "block.traverse.fir_fence": "ǝɔuǝℲ ɹᴉℲ",
+  "block.traverse.fir_fence_gate": "ǝʇɐ⅁ ǝɔuǝℲ ɹᴉℲ",
+  "block.traverse.fir_door": "ɹooᗡ ɹᴉℲ",
+  "block.traverse.fir_trapdoor": "ɹoopdɐɹ⟘ ɹᴉℲ",
+  "block.traverse.fir_shelf": "ɟꞁǝɥS ɹᴉℲ",
+
+  "entity.traverse.fir_boat": "ʇɐoᗺ ɹᴉℲ",
+  "entity.traverse.fir_chest_boat": "ʇsǝɥƆ ɥʇᴉʍ ʇɐoᗺ ɹᴉℲ",
+
+  "itemGroup.traverse.items": "sɯǝʇI ǝsɹǝʌɐɹ⟘",
+
+  "item.traverse.fir_boat": "ʇɐoᗺ ɹᴉℲ",
+  "item.traverse.fir_chest_boat": "ʇsǝɥƆ ɥʇᴉʍ ʇɐoᗺ ɹᴉℲ",
+
+  "tag.item.traverse.fir_logs": "sᵷoꞀ ɹᴉℲ",
+
+  "tag.item.c.planks_that_burn": "uɹnᗺ ʇɐɥʇ sʞuɐꞁԀ"
+}
