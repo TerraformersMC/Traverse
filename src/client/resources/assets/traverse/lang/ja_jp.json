@@ -1,0 +1,59 @@
+{
+  "biome.traverse.arid_highlands": "乾燥した高地",
+  "biome.traverse.autumnal_woods": "紅葉の森",
+  "biome.traverse.coniferous_forest": "針葉樹林",
+  "biome.traverse.desert_shrubland": "砂漠の低木地帯",
+  "biome.traverse.lush_swamp": "繁茂した沼地",
+  "biome.traverse.flatlands": "平坦地",
+  "biome.traverse.mini_jungle": "小さなジャングル",
+  "biome.traverse.rolling_hills": "なだらかな丘陵",
+  "biome.traverse.snowy_coniferous_forest": "雪の針葉樹林",
+  "biome.traverse.woodlands": "森林地帯",
+
+  "block.traverse.red_autumnal_leaves": "赤色の紅葉した葉",
+  "block.traverse.brown_autumnal_leaves": "茶色の紅葉した葉",
+  "block.traverse.orange_autumnal_leaves": "橙色の紅葉した葉",
+  "block.traverse.yellow_autumnal_leaves": "黄色の紅葉した葉",
+
+  "block.traverse.red_autumnal_sapling": "赤色の紅葉した苗木",
+  "block.traverse.brown_autumnal_sapling": "茶色の紅葉した苗木",
+  "block.traverse.orange_autumnal_sapling": "橙色の紅葉した苗木",
+  "block.traverse.yellow_autumnal_sapling": "黄色の紅葉した苗木",
+
+  "block.traverse.potted_red_autumnal_sapling": "赤色の紅葉した苗木の鉢植え",
+  "block.traverse.potted_brown_autumnal_sapling": "茶色の紅葉した苗木の鉢植え",
+  "block.traverse.potted_orange_autumnal_sapling": "橙色の紅葉した苗木の鉢植え",
+  "block.traverse.potted_yellow_autumnal_sapling": "黄色の紅葉した苗木の鉢植え",
+
+  "block.traverse.fir_log": "モミの原木",
+  "block.traverse.stripped_fir_log": "樹皮を剥いだモミの原木",
+  "block.traverse.stripped_fir_wood": "樹皮を剥いだモミの木",
+  "block.traverse.fir_wood": "モミの木",
+  "block.traverse.fir_leaves": "モミの葉",
+  "block.traverse.fir_sapling": "モミの苗木",
+  "block.traverse.potted_fir_sapling": "モミの苗木の鉢植え",
+  "block.traverse.fir_planks": "モミの板材",
+  "block.traverse.fir_stairs": "モミの階段",
+  "block.traverse.fir_slab": "モミのハーフブロック",
+  "block.traverse.fir_sign": "モミの看板",
+  "block.traverse.fir_hanging_sign": "モミの吊り看板",
+  "block.traverse.fir_button": "モミのボタン",
+  "block.traverse.fir_pressure_plate": "モミの感圧板",
+  "block.traverse.fir_fence": "モミのフェンス",
+  "block.traverse.fir_fence_gate": "モミのフェンスゲート",
+  "block.traverse.fir_door": "モミのドア",
+  "block.traverse.fir_trapdoor": "モミのトラップドア",
+  "block.traverse.fir_shelf": "モミの棚",
+
+  "entity.traverse.fir_boat": "モミのボート",
+  "entity.traverse.fir_chest_boat": "チェスト付きのモミのボート",
+
+  "itemGroup.traverse.items": "Traverse アイテム",
+
+  "item.traverse.fir_boat": "モミのボート",
+  "item.traverse.fir_chest_boat": "チェスト付きのモミのボート",
+
+  "tag.item.traverse.fir_logs": "モミの原木",
+
+  "tag.item.c.planks_that_burn": "燃える板材"
+}
